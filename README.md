@@ -33,5 +33,4 @@ This project is an interactive Power BI dashboard created using an Amazon produc
 - amazon.csv
 - dashboard.png
 
-## Author
-Jay
+
